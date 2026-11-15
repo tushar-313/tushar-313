@@ -19,7 +19,7 @@ tushar = {
     ],
     "stack"   : ["React", "Node.js", "MongoDB", "Python", "FastAPI", "PostgreSQL"],
     "dsa"     : "2★ CodeChef | 2000+ problems solved",
-    "os"      : "GSSoC '26 Contributor | Open Source Lead",
+    "os"      : "GSSoC '26 Contributor | Hacktoberfest Hack Day Winner",
     "hobbies" : ["Coding", "Hackathons", "Building Projects"],
     "goal"    : "Write production-ready code, not just make things work"
 }
