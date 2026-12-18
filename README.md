@@ -115,8 +115,12 @@ Open source is where I learn the most: real codebases, real reviews, and code th
   <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tushar-313&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
 </p>
 
+---
+
+##Contribution Graph
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tushar-313&theme=tokyonight" alt="Contribution activity"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tushar-313&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F0C75E&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
 ---
