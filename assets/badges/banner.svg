@@ -1,0 +1,55 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F1A"/>
+      <stop offset="1" stop-color="#1B1035"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#22D3EE;#A78BFA" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#22D3EE" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="45"/></filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+
+  <!-- floating glow orbs -->
+  <circle r="90" fill="#7C3AED" opacity="0.45" filter="url(#blur)">
+    <animate attributeName="cx" values="200;420;200" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;220;80" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="80" fill="#22D3EE" opacity="0.35" filter="url(#blur)">
+    <animate attributeName="cx" values="1000;780;1000" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;90;250" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- name -->
+  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif"
+        font-size="76" font-weight="800" fill="url(#name)" opacity="0">
+    Tushar Agarwal
+    <animate attributeName="opacity" from="0" to="1" dur="1.5s" fill="freeze"/>
+  </text>
+
+  <!-- animated underline -->
+  <line x1="420" y1="175" x2="780" y2="175" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="360" stroke-dashoffset="360">
+    <animate attributeName="stroke-dashoffset" from="360" to="0" dur="1.6s" begin="0.8s" fill="freeze"/>
+  </line>
+
+  <!-- rotating roles -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="26" fill="#E5E7EB" text-anchor="middle">
+    <text x="600" y="230" opacity="0">Full Stack Developer
+      <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.05;0.30;0.35;0.7;0.9;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="230" opacity="0">Open Source Lead
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.63;0.68;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="230" opacity="0">Competitive Programmer
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
