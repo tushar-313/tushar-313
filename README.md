@@ -1,12 +1,19 @@
-<h1 align="center">Tushar Agarwal</h1>
-
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Tushar+Agarwal&loop=false" alt="Tushar Agarwal"/>
+</h1>
 <p align="center">
-  Full Stack Developer · Open Source Contributor · Building Real-World Products
+  Full Stack Developer
+  <span>&nbsp; · &nbsp;</span>
+  Open Source Contributor
+  <span>&nbsp; · &nbsp;</span>
+  Building Real-World Products
 </p>
+<!-- <p align="center">
+  Full Stack Developer · Open Source Contributor · Building Real-World Products
+</p> -->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">LinkedIn</a> ·
-  <a href="https://x.com/tushar31_">X</a> ·
   <a href="mailto:tusharr9012@gmail.com">Email</a>
 </p>
 
