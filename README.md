@@ -97,12 +97,14 @@ Open source is where I learn the most: real codebases, real reviews, and code th
 - 🌍 **GSSoC '26 Rank #812** — Ranked in the top 2% among 50,000+ participants.
 ## GSSoC '26 Badges
 
+### GSSoC '26 Badges
+
 <p align="center">
-  <img src="assets/badges/bounty-hunter.webp" width="140" alt="Bounty Hunter"/>
-  <img src="assets/badges/building-momentum.webp" width="140" alt="Building Momentum"/>
-  <img src="assets/badges/elite.webp" width="140" alt="Elite"/>
-  <img src="assets/badges/power-contributor.webp" width="140" alt="Power Contributor"/>
-  <img src="assets/badges/rising-star.webp" width="140" alt="Rising Star"/>
+  <img src="assets/badges/gssoc-badge-bounty_hunter.png" width="140" alt="Bounty Hunter"/>
+  <img src="assets/badges/gssoc-badge-building_momentum.png" width="140" alt="Building Momentum"/>
+  <img src="assets/badges/gssoc-badge-elite%20(1).png" width="140" alt="Elite"/>
+  <img src="assets/badges/gssoc-badge-power_contributor.png" width="140" alt="Power Contributor"/>
+  <img src="assets/badges/gssoc-badge-rising_star.png" width="140" alt="Rising Star"/>
 </p>
 
 
