@@ -120,7 +120,7 @@ Open source is where I learn the most: real codebases, real reviews, and code th
 ##Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tushar-313&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F0C75E&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tushar-313&theme=tokyo-night" alt="GitHub Activity Graph"/>
 </p>
 
 ---
