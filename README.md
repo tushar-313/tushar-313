@@ -95,13 +95,14 @@ Open source is where I learn the most: real codebases, real reviews, and code th
 
 - 🏆 **Hacktoberfest Hack Day Winner** — Built [FlockGuard](https://github.com/tushar-313/hacktoberfest_hackday), an offline AI-powered early-warning platform for poultry health using Gemma 4, Ollama, FastAPI and React.
 - 🌍 **GSSoC '26 Rank #812** — Ranked in the top 2% among 50,000+ participants.
+## GSSoC '26 Badges
 
 <p align="center">
-  <img src="assets/badges/badge1.png" alt="GSSoC '26 badge 1" width="90"/>
-  <img src="assets/badges/badge2.png" alt="GSSoC '26 badge 2" width="90"/>
-  <img src="assets/badges/badge3.png" alt="GSSoC '26 badge 3" width="90"/>
-  <img src="assets/badges/badge4.png" alt="GSSoC '26 badge 4" width="90"/>
-  <img src="assets/badges/badge5.png" alt="GSSoC '26 badge 5" width="90"/>
+  <img src="assets/badges/bounty-hunter.webp" width="140" alt="Bounty Hunter"/>
+  <img src="assets/badges/building-momentum.webp" width="140" alt="Building Momentum"/>
+  <img src="assets/badges/elite.webp" width="140" alt="Elite"/>
+  <img src="assets/badges/power-contributor.webp" width="140" alt="Power Contributor"/>
+  <img src="assets/badges/rising-star.webp" width="140" alt="Rising Star"/>
 </p>
 
 
