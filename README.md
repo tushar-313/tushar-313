@@ -114,14 +114,17 @@ Open source is where I learn the most: real codebases, real reviews, and code th
 
 
 ## GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.shion.dev/api?username=tushar-313&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tushar-313&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=tushar-313&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tushar-313&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tushar-313&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/>
 </p>
+
 
 ---
 
