@@ -21,14 +21,12 @@
 
 ## About Me
 
-I'm Tushar, a developer passionate about building full-stack applications, exploring backend engineering, and contributing to open source. I enjoy working on real-world problems and turning ideas into usable products.
+I'm **Tushar Agarwal**, a second-year **B.Tech Computer Science and Engineering (CSE) student at the Indian Institute of Information Technology, Nagpur (IIIT Nagpur)**. I'm passionate about building full-stack applications, exploring backend engineering, and contributing to open source. I enjoy working on real-world problems and turning ideas into usable products.
 
-- 🎓 **College:** IIIT Nagpur
 - 💼 **Roles:** Open Source Lead at Elevate IIITN · Web Development Lead at IOTICS IIITN
 - 🛠️ **Focus:** Full Stack Development · Backend Engineering · Developer Tools
 - 🧩 **DSA:** 2★ CodeChef · 800+ problems solved on LeetCode
 - 🌍 **Open Source:** GSSoC '26 · SWoC Contributor
-- 🏆 **Achievement:** Hacktoberfest Hack Day Winner
 ---
 
 
