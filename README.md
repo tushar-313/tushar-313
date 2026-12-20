@@ -13,9 +13,9 @@
 </p> -->
 
 <p align="center">
-  <a href="https://www.tusharagarwal.me/">Portfolio\</a> ·
-  <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">LinkedIn\</a> ·
-  <a href="mailto:tusharr9012@gmail.com">Email\</a>
+  <a href="https://www.tusharagarwal.me/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">LinkedIn</a> ·
+  <a href="mailto:tusharr9012@gmail.com">Email</a>
 </p>
 
 ---
