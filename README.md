@@ -13,8 +13,9 @@
 </p> -->
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">LinkedIn</a> ·
-  <a href="mailto:tusharr9012@gmail.com">Email</a>
+  <a href="https://www.tusharagarwal.me/">Portfolio\</a> ·
+  <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">LinkedIn\</a> ·
+  <a href="mailto:tusharr9012@gmail.com">Email\</a>
 </p>
 
 ---
@@ -142,6 +143,9 @@ Open source is where I learn the most: real codebases, real reviews, and code th
   <a href="https://www.linkedin.com/in/tushar-agarwal-205b01374/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="https://www.tusharagarwal.me/">
+<img src="https://img.shields.io/badge/Portfolio-B13D2C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
   <a href="https://leetcode.com/u/tushar_313/">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
